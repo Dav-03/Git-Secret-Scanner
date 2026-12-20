@@ -5,8 +5,10 @@ credentials: API keys, access tokens and private keys. It combines regex rules
 for known key formats with Shannon entropy analysis to catch generic secrets,
 and runs as a CLI, a pre-commit hook and a GitHub Action.
 
-Built for a cybersecurity course project. Inspired by
-[gitleaks](https://github.com/gitleaks/gitleaks), with a smaller scope.
+**Report:** https://drive.google.com/file/d/1N6STRm6c6CR6jF7tSrSCajIHYfpDk7kb/view?usp=sharing 
+
+Inspired by
+[gitleaks](https://github.com/gitleaks/gitleaks).
 
 ## Why history matters
 
